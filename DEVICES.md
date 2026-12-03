@@ -509,6 +509,7 @@
 
 ### Air Purifiers
 
+- AIREAL AEH800 air purifier with humidifier
 - Alen BreatheSmart 35i and 45i air purifiers
 - AP402 air purifier
 - Arlec APR005HA air purifier
